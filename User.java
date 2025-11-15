@@ -112,8 +112,8 @@ public class User {
         return total;
     }
 
-    
     public boolean checkPassword(String pass) {
         return this.password.equals(pass);
     }
+    // cheak
 }
